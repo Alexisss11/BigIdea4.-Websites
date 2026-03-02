@@ -1,1 +1,20 @@
+<!DOCTYPE html/>
+<head>
+    <title>first website</title>
+    </head>
+    <body style="background-color: hotpink;">
+    <h1 style="background-color: aquamarine;">Alexis Salazae</h1>
+    <h2 style="background-color: beige;">John Hancock Colege Prep</h2>
+    <h3 style="background-color: blueviolet;">scxhool address</h3>
+        <h4 style="background-color: crimson;">school number</h4>
+    <br>
+    <hr>
+        <p style="background-color: darkgreen;">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Harum perspiciatis nemo dolore dolorem velit fugiat, optio voluptas voluptatibus laboriosam, a recusandae obcaecati consectetur sunt quia qui iusto enim repellendus! Dolores!</p>
+    <br>
+    <br>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus, minima? Unde, officia. Incidunt perspiciatis cum alias illo. Reprehenderit impedit, est deserunt velit accusantium pariatur iusto neque omnis fugit dolorum eum?</p>
 
+        <img src="https://mywoof.com/cdn/shop/files/what-are-the-top-10-most-popular-dog-breeds_6123531017718663713_20250110.jpg" alt="">
+        <img src="https://images.squarespace-cdn.com/content/v1/54822a56e4b0b30bd821480c/45ed8ecf-0bb2-4e34-8fcf-624db47c43c8/Golden+Retrievers+dans+pet+care.jpeg" alt="">
+
+        <iframe width="1840" height="1035" src="https://www.youtube.com/embed/5krgzahH824" title="Minecraft: DROPPING INTO SPACE! - 15 DROPPERS - Custom Map [1]" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
